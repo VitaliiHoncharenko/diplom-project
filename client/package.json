@@ -14,7 +14,7 @@
     "react-router-dom": "^5.1.2",
     "react-scripts": "5.0.1",
     "sass": "1.77.8",
-    "serve": "^11.3.0"
+    "serve": "^14.2.8"
   },
   "scripts": {
     "start": "react-scripts start",
